@@ -4,7 +4,7 @@ Odborný komentár k slovenskému zákonu Slovenskej národnej rady č. 369/1990
 
 Zákon je základným predpisom slovenskej obecnej samosprávy. Vymedzuje postavenie obce ako samostatného územného samosprávneho a správneho celku, jej územie, názov a symboly, práva a povinnosti obyvateľov, samosprávnu pôsobnosť a prenesený výkon štátnej správy, všeobecne záväzné nariadenia, orgány obce (obecné zastupiteľstvo, starosta, obecná rada, komisie, obecný úrad, hlavný kontrolór), spoluprácu obcí a združenia obcí, postavenie miest, postavenie poslancov, ako aj správne delikty a priestupky.
 
-Konsolidované znenie účinné od **15. 7. 2026** (posledné časové znenie zverejnené na Slov-Lexe ku dňu spracovania, 7. 12. 2026). Zdroj: [slov-lex.sk – znenie 20260715](https://static.slov-lex.sk/static/SK/ZZ/1990/369/20260715.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1990/369/ZZ_1990_369_20260715.pdf). Budúce znenia ku dňu spracovania neboli zverejnené.
+Konsolidované znenie účinné od **1. 1. 2027** (posledné časové znenie zverejnené na Slov-Lexe ku dňu aktualizácie, 23. 12. 2026). Zdroj: [slov-lex.sk – znenie 20270101](https://static.slov-lex.sk/static/SK/ZZ/1990/369/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1990/369/ZZ_1990_369_20270101.pdf). Budúce znenia ku dňu aktualizácie neboli zverejnené. Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 4 a § 12.
 
 ## Obsah
 

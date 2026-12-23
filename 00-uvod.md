@@ -6,9 +6,10 @@
 
 - **Číslo:** 369/1990 Zb., **Názov:** zákon o obecnom zriadení, **Prijal:** Slovenská národná rada
 - **Účinnosť pôvodného znenia:** dňom volieb do orgánov samosprávy obcí v roku 1990 (§ 32)
-- **Konsolidované znenie účinné od:** 15. 7. 2026 (stav overený 7. 12. 2026)
-- **Zdroj:** [slov-lex.sk – znenie 20260715](https://static.slov-lex.sk/static/SK/ZZ/1990/369/20260715.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1990/369/ZZ_1990_369_20260715.pdf)
-- **Budúce znenia:** ku dňu spracovania neboli na Slov-Lexe zverejnené
+- **Konsolidované znenie účinné od:** 1. 1. 2027 (stav overený 23. 12. 2026)
+- **Zdroj:** [slov-lex.sk – znenie 20270101](https://static.slov-lex.sk/static/SK/ZZ/1990/369/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1990/369/ZZ_1990_369_20270101.pdf)
+- **Budúce znenia:** ku dňu aktualizácie neboli na Slov-Lexe zverejnené
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 4 a § 12.
 
 ## Systematika zákona
 

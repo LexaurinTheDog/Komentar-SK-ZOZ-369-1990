@@ -425,6 +425,10 @@ Príklad: Majiteľka chaty v obci s trvalým pobytom inde sa môže zúčastniť
 > a) stavba musí byť umiestnená v katastrálnom území alebo v jej jednotlivej časti, v ktorej sa vykonáva investičná činnosť, a musí byť určená na niektorý z účelov, na ktorý možno použiť výnos z miestneho poplatku za rozvoj, a
 >
 > b) obec je ako orgán územného plánovania dotknutým orgánom podľa Stavebného zákona v konaní o stavebnom zámere a vydáva záväzné stanovisko k súladu dohody podľa prvej vety v časti zhotovenia stavby s návrhom stavebného zámeru.
+>
+> (7) Na účel starostlivosti obce o jej obyvateľov pri životných jubileách, narodeniach a iných významných udalostiach v živote obyvateľov obce je obec oprávnená spracúvať osobné údaje obyvateľov obce v rozsahu titul, meno, priezvisko, adresa pobytu a dátum narodenia. Spracúvanie osobných údajov podľa prvej vety je považované za plnenie úlohy realizovanej vo verejnom záujme.
+>
+> (8) Na účel zabezpečenia verejného poriadku a bezpečnosti v obci, ochrany života, zdravia a majetku je obec oprávnená monitorovať priestory prístupné verejnosti. Ak záznam vyhotovený podľa prvej vety nie je využitý na účely trestného konania alebo správneho konania, obec je povinná ho zlikvidovať najneskôr v lehote 15 dní odo dňa nasledujúceho po dni, v ktorom bol záznam vyhotovený.
 
 *Poznámka pod čiarou:* [5a] Napríklad zákon č. 582/2004 Z. z. o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady v znení neskorších predpisov, zákon č. 447/2015 Z. z. o miestnom poplatku za rozvoj a o zmene a doplnení niektorých zákonov.
 
@@ -450,7 +454,11 @@ Odsek 5 rozlišuje obligatórne a fakultatívne nariadenia. Obec musí nariaden�
 
 Odsek 6 upravuje dohodu s investorom: obec sa môže s investorom písomne dohodnúť, že súčasťou investičnej činnosti bude aj iná činnosť na účet investora v prospech obce, ktorej výsledok sa bezodplatne prevedie na obec. Ak ide o stavbu, musí byť umiestnená v katastrálnom území (alebo jeho časti) investičnej činnosti a určená na účel, na ktorý možno použiť výnos z miestneho poplatku za rozvoj; obec ako dotknutý orgán vydáva záväzné stanovisko k súladu dohody so stavebným zámerom. Text odkazuje na „odsek 2 písm. k)“, hoci investičnú činnosť upravuje odsek 3 písm. k); systematickým výkladom treba odkaz vztiahnuť na odsek 3. Prechodné ustanovenie § 30i ods. 1 dočasne obmedzilo uplatnenie odseku 6 písm. b).
 
-Príklad: Developer stavia obytný súbor a dohodne sa s obcou, že na vlastné náklady zrekonštruuje priľahlé detské ihrisko a odovzdá ho bezodplatne obci. Ide o dohodu podľa § 4 ods. 6.
+Od 1. 1. 2027 zákon č. 339/2026 Z. z. doplnil odseky 7 a 8, ktoré dávajú obci výslovný zákonný základ na dve bežné činnosti spojené so spracúvaním osobných údajov. Podľa odseku 7 smie obec na účel starostlivosti o obyvateľov pri životných jubileách, narodeniach (napríklad uvítanie novorodenca) a iných významných udalostiach v ich živote spracúvať osobné údaje obyvateľov obce, avšak len v uzavretom rozsahu: titul, meno, priezvisko, adresa pobytu a dátum narodenia. Zákon výslovne ustanovuje, že ide o plnenie úlohy realizovanej vo verejnom záujme; obec teda na takéto spracúvanie (napríklad zostavenie zoznamu jubilantov a zaslanie blahoželania alebo pozvánky) nepotrebuje súhlas dotknutých osôb. Iné údaje a iný účel týmto ustanovením pokryté nie sú.
+
+Odsek 8 oprávňuje obec monitorovať priestory prístupné verejnosti na účel zabezpečenia verejného poriadku a bezpečnosti v obci a ochrany života, zdravia a majetku; nadväzuje tak na úlohu podľa odseku 3 písm. n). Zákon súčasne viaže uchovávanie záznamov na prísnu lehotu: ak sa záznam nevyužije na účely trestného konania alebo správneho konania, obec ho musí zlikvidovať najneskôr do 15 dní, pričom lehota začína plynúť dňom nasledujúcim po dni vyhotovenia záznamu. Dlhšie uchovávanie je teda prípustné len pri zázname využitom v takom konaní.
+
+Príklad: Developer stavia obytný súbor a dohodne sa s obcou, že na vlastné náklady zrekonštruuje priľahlé detské ihrisko a odovzdá ho bezodplatne obci. Ide o dohodu podľa § 4 ods. 6. Ak obec záznam z kamery na námestí nepoužije v trestnom ani správnom konaní, musí ho zlikvidovať najneskôr v 15-dňovej lehote plynúcej odo dňa nasledujúceho po jeho vyhotovení.
 
 ### § 5 — Vzťah štátu a obce
 
