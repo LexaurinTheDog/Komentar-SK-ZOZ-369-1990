@@ -122,6 +122,10 @@ Odsek 4 vymedzuje vyhradenú pôsobnosť zastupiteľstva. Ide najmä o zásady h
 
 Príklad: Starosta bez uznesenia zastupiteľstva podpíše zmluvu o úvere. Keďže rozhodovanie o prijatí úveru je vyhradené zastupiteľstvu podľa ods. 4 písm. b), starosta prekročil svoju právomoc.
 
+**Rozsah vôle vytvorenej zastupiteľstvom.** Pri aplikácii odseku 4 písm. a) na uznesenie č. 16/2009 súd porovnal schválený súbor pozemkov s rozsahom záväzku podpísaného primátorom. Podpis zmluvy obmedzenej na zastavanú plochu nezodpovedal rozhodnutiu zastupiteľstva o predaji celku (body 37 a 44).
+
+*Krajský súd v Žiline, rozsudok zo dňa 28. 2. 2018, [13Cob/140/2017](https://obcan.justice.sk/content/public/item/9d8b5ca8-1602-4ff3-b0f4-0a9ce922073f), ECLI:SK:KSZA:2018:5611211360.6.*
+
 ### § 11a
 
 **Znenie predpisu:**
@@ -301,6 +305,14 @@ Odseky 6 až 8 upravujú suspenzívne veto. Starosta môže pozastaviť výkon u
 Odseky 9 a 10 odkazujú platové pomery na osobitný zákon a ukladajú starostovi prehlbovať si vedomosti potrebné na výkon funkcie.
 
 Príklad: Zastupiteľstvo schváli predaj pozemku za cenu výrazne pod hodnotou. Starosta uznesenie do 10 dní nepodpíše. Ak ho zastupiteľstvo so 7 poslancami do troch mesiacov nepotvrdí aspoň 5 hlasmi, uznesenie stráca platnosť.
+
+**Postavenie starostu pri podpise zmluvy.** Kupujúci poukazovali na to, že zmluvu podpísal riadne zvolený starosta a opatril ju obecnou pečiatkou. Okresný súd pri posúdení námietky, že neplatnosť vyvolala sama obec, prihliadol na to, že zastupiteľstvo o prevode nevedelo. Samotné postavenie starostu ako štatutára preto v danom prípade nepostačovalo na pripísanie pozmenenia uznesenia obci.
+
+*Okresný súd Martin, rozhodnutie zo dňa 3. 5. 2016, [11C/122/2015](https://obcan.justice.sk/content/public/item/48126831-74cd-464f-a308-359d8dde065e), ECLI:SK:OSMT:2016:5715215364.5.*
+
+**Tvorba a prejav vôle obce.** Pri prevode, o ktorom malo rozhodnúť zastupiteľstvo, mohol starosta podľa krajského súdu navonok prejaviť jeho rozhodnutie. Chýbajúcu vôľu zastupiteľstva nemohol vytvoriť sám. Pre posúdenie účinkov zmluvy súd vychádzal z rozdelenia právomocí pri nakladaní s majetkom obce podľa osobitného zákona (body 7 až 9).
+
+*Krajský súd v Žiline, rozsudok zo dňa 12. 10. 2016, [7Co/307/2016](https://obcan.justice.sk/content/public/item/af582224-0bec-425f-8e95-8c5e12c25dc9), ECLI:SK:KSZA:2016:5715215364.1.*
 
 ### § 13a
 
